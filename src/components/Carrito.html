@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Carrito de Compras</title>
+  <link rel="stylesheet" href="../estilos/carrito.css" />
+</head>
+<body>
+  <header>
+    <h1>Tu Carrito</h1>
+    <nav>
+      <a href="/">Inicio</a>
+      <a href="/secciones/comedor.html">Comedor</a>
+      <a href="/secciones/sala.html">Sala</a>
+      <a href="/secciones/dormitorio.html">Dormitorio</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="carrito">
+      <table>
+        <thead>
+          <tr>
+            <th>Producto</th>
+            <th>Precio Unitario</th>
+            <th>Cantidad</th>
+            <th>Subtotal</th>
+            <th>Eliminar</th>
+          </tr>
+        </thead>
+        <tbody id="lista-carrito">
+          <!-- Los productos se insertarán dinámicamente con JavaScript -->
+        </tbody>
+      </table>
+
+      <div class="resumen">
+        <h2>Total: <span id="total">S/ 0.00</span></h2>
+        <button id="btn-comprar">Finalizar Compra</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 INVERSIONES MÚLTIPLES PUMA S.R.L.</p>
+  </footer>
+
+  <script src="../scripts/carrito.js"></script>
+</body>
+</html>

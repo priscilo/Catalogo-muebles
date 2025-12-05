@@ -1,0 +1,180 @@
+/* src/styles.css */
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+    padding-bottom: 4rem;
+}
+
+/* Encabezado */
+.header {
+    background-color: #222;
+    color: #fff;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header .logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.header .logo img {
+    width: 32px;
+    height: 32px;
+}
+
+.navegacion ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+
+.navegacion a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.navegacion a:hover {
+    text-decoration: underline;
+}
+
+/* Productos */
+.grid-productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+    padding: 2rem;
+}
+
+.producto {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 1rem;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.producto img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+.producto h3 {
+    margin: 0.5rem 0;
+    font-size: 1.1rem;
+}
+
+.producto .precio {
+    display: block;
+    margin: 0.5rem 0;
+    font-weight: bold;
+    color: #00796b;
+}
+
+.btn-agregar {
+    background-color: #00796b;
+    color: #fff;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-agregar:hover {
+    background-color: #004d40;
+}
+
+/* Carrito */
+.carrito {
+    background-color: #fff;
+    border-top: 2px solid #00796b;
+    padding: 1rem 2rem;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.lista-carrito {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.item-carrito {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.item-carrito button.eliminar {
+    background: none;
+    border: none;
+    color: #c62828;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.total {
+    font-weight: bold;
+    margin-top: 0.5rem;
+}
+
+.acciones-carrito {
+    margin-top: 1rem;
+    display: flex;
+    gap: 1rem;
+}
+
+.btn-vaciar,
+.btn-comprar {
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-vaciar {
+    background-color: #c62828;
+    color: #fff;
+}
+
+.btn-comprar {
+    background-color: #2e7d32;
+    color: #fff;
+}
+
+/* Footer */
+.footer {
+    background-color: #222;
+    color: #ccc;
+    text-align: center;
+    padding: 2rem 1rem;
+    margin-top: 4rem;
+}
+
+.footer a {
+    color: #80cbc4;
+    text-decoration: none;
+    margin: 0 0.5rem;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}

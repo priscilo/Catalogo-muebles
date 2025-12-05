@@ -1,0 +1,72 @@
+<!-- src/secciones/sala.html -->
+
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Muebles de Sala</title>
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <!-- Encabezado -->
+    <div id="header-container"></div>
+
+    <main>
+      <h2>Muebles para Sala</h2>
+      <section id="productos-sala" class="grid-productos">
+        <!-- Los productos se cargarán dinámicamente aquí -->
+      </section>
+    </main>
+
+    <!-- Carrito -->
+    <div id="carrito-container"></div>
+
+    <!-- Pie de página -->
+    <div id="footer-container"></div>
+
+    <script src="../script.js" defer></script>
+    <script type="module">
+      import carrito from "../utils/carrito.js";
+
+      async function cargarProductos() {
+        try {
+          const res = await fetch("../data/productos.json");
+          const productos = await res.json();
+          const contenedor = document.getElementById("productos-sala");
+
+          const filtrados = productos.filter(p => p.categoria === "sala");
+
+          filtrados.forEach(producto => {
+            const card = document.createElement("div");
+            card.className = "producto";
+            card.innerHTML = `
+              <img src="${producto.imagen}" alt="${producto.nombre}" />
+              <h3>${producto.nombre}</h3>
+              <p>${producto.descripcion}</p>
+              <span class="precio">S/ ${producto.precio}</span>
+              <button class="btn-agregar" data-id="${producto.id}">Agregar al carrito</button>
+            `;
+            contenedor.appendChild(card);
+          });
+
+          contenedor.addEventListener("click", e => {
+            if (e.target.classList.contains("btn-agregar")) {
+              const id = e.target.dataset.id;
+              const producto = productos.find(p => p.id === id);
+              carrito.agregar(producto);
+              carrito.renderizar(document.getElementById("lista-carrito"));
+            }
+          });
+
+          carrito.cargar();
+          carrito.renderizar(document.getElementById("lista-carrito"));
+        } catch (err) {
+          console.error("Error al cargar productos:", err);
+        }
+      }
+
+      document.addEventListener("DOMContentLoaded", cargarProductos);
+    </script>
+  </body>
+</html>

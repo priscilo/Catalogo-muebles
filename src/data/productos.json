@@ -1,0 +1,34 @@
+[
+    {
+        "id": "sofa-001",
+        "nombre": "Sofá de 3 plazas",
+        "categoria": "sala",
+        "precio": 1299.90,
+        "imagen": "../public/img/sofa.webp",
+        "descripcion": "Sofá moderno tapizado en lino gris, ideal para salas amplias."
+    },
+    {
+        "id": "escritorio-002",
+        "nombre": "Escritorio Ejecutivo",
+        "categoria": "oficina",
+        "precio": 899.50,
+        "imagen": "../public/img/escritorio.webp",
+        "descripcion": "Escritorio de madera con acabado nogal y amplio espacio de almacenamiento."
+    },
+    {
+        "id": "cama-003",
+        "nombre": "Cama Queen con cabecera",
+        "categoria": "dormitorio",
+        "precio": 1590.00,
+        "imagen": "../public/img/cama.webp",
+        "descripcion": "Cama tamaño queen con cabecera acolchada y estructura de madera sólida."
+    },
+    {
+        "id": "mesa-004",
+        "nombre": "Mesa de comedor 6 personas",
+        "categoria": "comedor",
+        "precio": 1149.75,
+        "imagen": "../public/img/mesa-comedor.webp",
+        "descripcion": "Mesa rectangular de madera clara con capacidad para seis comensales."
+    }
+]
